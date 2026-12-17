@@ -1,0 +1,46 @@
+<div class="tool-tabs" role="tablist" aria-label="资产登记工具">
+<button role="tab" id="tab-a" aria-controls="pane-a" aria-selected="true">登记</button>
+<button role="tab" id="tab-b" aria-controls="pane-b" aria-selected="false" tabindex="-1">体检</button>
+<button role="tab" id="tab-c" aria-controls="pane-c" aria-selected="false" tabindex="-1">导入导出</button>
+</div>
+<div class="pane" id="pane-a" role="tabpanel" aria-labelledby="tab-a">
+ <form id="form" class="form" novalidate autocomplete="off">
+  <div class="grid2">
+   <div><label for="f-name">名称 <i>必填</i></label><input id="f-name" maxlength="80" placeholder="例如 2024 年家庭春节合影"></div>
+   <div><label for="f-category">类别 <i>必填</i></label><select id="f-category"></select></div>
+   <div><label for="f-source">来源</label><input id="f-source" maxlength="60" placeholder="手机相机、扫描件、他人分享"></div>
+   <div><label for="f-importance">重要程度 <i>必填</i></label><select id="f-importance"><option>关键</option><option>高</option><option selected>中</option><option>低</option></select></div>
+   <div><label for="f-created">创建时间</label><input id="f-created" maxlength="16" placeholder="2024、2024-02 或 2024-02-10 14:30"></div>
+   <div><label for="f-modified">修改时间</label><input id="f-modified" maxlength="16" placeholder="同上"></div>
+   <div><label for="f-version">版本</label><input id="f-version" maxlength="40" placeholder="原片 / 终稿 / 导出 2025-12"></div>
+   <div><label for="f-format">格式</label><input id="f-format" maxlength="40" placeholder="HEIC、JPEG、PDF、Markdown"></div>
+   <div class="wide"><label for="f-rights">权利</label><input id="f-rights" maxlength="120" placeholder="个人所有；可分享给家人。只写权利状态，不写激活码"></div>
+   <div class="wide"><label for="f-locations">保存位置（用 + 分隔多处）</label><input id="f-locations" maxlength="200" placeholder="iCloud 照片 + 外置硬盘「Media_2025」"></div>
+   <div class="wide"><label for="f-handover">接管说明（不写任何密码）</label><textarea id="f-handover" rows="2" maxlength="400" placeholder="家人怎么在不需要你密码的情况下合法拿到它"></textarea></div>
+   <div class="wide hashrow"><label for="f-checksum">校验信息（SHA-256）</label><input id="f-checksum" maxlength="80" placeholder="可以手贴，也可以从本机文件算">
+    <label class="filebtn" for="f-hash">从本机文件算<input type="file" id="f-hash"></label><span id="f-file" class="hint"></span></div>
+   <div class="wide"><label for="f-note">备注</label><input id="f-note" maxlength="200"></div>
+  </div>
+  <p class="hint">文件只在这台设备的浏览器里读，用来算摘要和认格式，不上传、不保存内容。登记表本身只存在这台设备的浏览器里。</p>
+  <div class="row"><button type="submit" class="btn-main" id="b-save">保存这一条</button><button type="button" id="b-reset">清空表单</button><button type="button" id="b-demo">载入 6 条示例</button></div>
+  <ul id="f-msg" class="msgs" aria-live="polite"></ul>
+ </form>
+ <div class="row"><label for="l-imp">重要程度</label><select id="l-imp"><option value="">全部</option><option>关键</option><option>高</option><option>中</option><option>低</option></select><label for="l-q">搜索</label><input id="l-q" type="search" placeholder="名称、位置"><span id="l-n" class="hint"></span></div>
+ <div class="tw tw-list" tabindex="0" role="region" aria-label="登记表"><table id="l-table"><thead><tr><th>名称</th><th>类别</th><th>重要程度</th><th>保存位置</th><th>接管说明</th><th>校验</th><th></th></tr></thead><tbody id="l-body"></tbody></table></div>
+ <p id="l-empty" class="empty">还没有登记。先填一条，或者载入示例看看。</p>
+</div>
+<div class="pane" id="pane-b" role="tabpanel" aria-labelledby="tab-b" hidden>
+ <div id="h-tiles" class="tiles"></div>
+ <h4>要处理的问题</h4><ol id="h-issues" class="issues"></ol>
+ <div class="row"><button type="button" class="btn-main" id="b-hand">下载接管清单（Markdown）</button></div>
+ <p class="hint">建议值：关键 / 高级资产至少 2 处保存、其中 1 处离线或异地，并写好接管说明。照片格式参照美国国会图书馆的推荐格式表（静态图像首选 TIFF / JPEG2000 / PNG / JPEG）。</p>
+</div>
+<div class="pane" id="pane-c" role="tabpanel" aria-labelledby="tab-c" hidden>
+ <div class="row"><button type="button" id="b-csv">导出 CSV</button><button type="button" id="b-json">导出 JSON</button><button type="button" id="b-manifest">导出 manifest-sha256.txt（BagIt）</button></div>
+ <p class="hint">manifest 只收「有文件名、有 SHA-256」的记录，格式和 BagIt 一样，可以放进 bag 用 bagit-python 校验，也可以在文件旁边用 <code>sha256sum -c</code> 核对（路径前面的 data/ 要按实际位置调整）。</p>
+ <h4>导入</h4>
+ <div class="row"><label class="filebtn" for="i-file">选 CSV 或 JSON 文件<input type="file" id="i-file" accept=".csv,.json,text/csv,application/json"></label><label for="i-mode">方式</label><select id="i-mode"><option value="append">追加</option><option value="replace">替换现有</option></select></div>
+ <label for="i-text" class="lb">或者贴进来</label><textarea id="i-text" rows="5" placeholder="第一行是表头：名称,类别,重要程度,…"></textarea>
+ <div class="row"><button type="button" class="btn-main" id="b-import">导入</button></div>
+ <ul id="i-msg" class="msgs" aria-live="polite"></ul>
+</div>

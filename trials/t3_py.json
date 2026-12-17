@@ -1,0 +1,86 @@
+{
+ "versions": {
+  "bagit": "1.9.0",
+  "ocfl-py": "2.1.0",
+  "opf-fido": "1.6.1"
+ },
+ "bagit": {
+  "files": 7,
+  "manifest_lines_equal": true,
+  "bag_valid_with_our_manifest": true,
+  "tamper_detected": true,
+  "tamper_msg": "Payload-Oxum validation failed. Expected 7 files and 2749 bytes but found 7 files and 2716 bytes"
+ },
+ "ocfl": {
+  "digestAlgorithm": "sha512",
+  "versions": [
+   "v1",
+   "v2"
+  ],
+  "head": "v2",
+  "head_files": 6,
+  "digest_match": 6,
+  "compared_with_js": 5,
+  "compared_with_hashlib": 1,
+  "validate_rc": 0,
+  "validate_out": "OCFL v1.1 Object at /tmp/w2930_4fuvnnk6/obj is VALID",
+  "create_rc": 0,
+  "update_rc": 0,
+  "manifest_entries": 7
+ },
+ "fido": {
+  "rows": [
+   {
+    "file": "contract.pdf",
+    "fido_puid": "fmt/18",
+    "fido_format": "Acrobat PDF 1.4 - Portable Document Format",
+    "ours": "PDF 1.4",
+    "agree": true
+   },
+   {
+    "file": "export.zip",
+    "fido_puid": "x-fmt/263",
+    "fido_format": "ZIP Format",
+    "ours": "ZIP",
+    "agree": true
+   },
+   {
+    "file": "notes.md",
+    "fido_puid": "fmt/1149",
+    "fido_format": "Markdown",
+    "ours": "Markdown",
+    "agree": true
+   },
+   {
+    "file": "photo.jpg",
+    "fido_puid": "fmt/43",
+    "fido_format": "JPEG File Interchange Format",
+    "ours": "JPEG",
+    "agree": true
+   },
+   {
+    "file": "photo.png",
+    "fido_puid": "fmt/11",
+    "fido_format": "Portable Network Graphics",
+    "ours": "PNG",
+    "agree": true
+   },
+   {
+    "file": "register.csv",
+    "fido_puid": "x-fmt/18",
+    "fido_format": "Comma Separated Values",
+    "ours": "CSV",
+    "agree": true
+   },
+   {
+    "file": "renamed.jpg",
+    "fido_puid": "fmt/11",
+    "fido_format": "Portable Network Graphics",
+    "ours": "PNG",
+    "agree": true
+   }
+  ],
+  "agree": 7,
+  "total": 7
+ }
+}

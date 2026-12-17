@@ -1,0 +1,161 @@
+{
+ "passed": 31,
+ "total": 31,
+ "results": [
+  {
+   "name": "对话里的 13 个字段、6 个一级类目、4 级重要程度",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截：密码",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截：验证码",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截：私钥文件头",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截：12 个英文单词的助记词",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截：API 密钥",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截：恢复码",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截：激活码",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截：校验位正确的身份证号（构造号码）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "不误拦：校验位错的 18 位数字",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截：通过 Luhn 校验的卡号（测试卡号 4111…）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "提醒：手机号、邮箱、完整私有路径",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "不误拦：对话示例里的「激活信息由用户另行安全保管」",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "拦截结果只显示打码后的片段",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "校验信息：64 位十六进制通过，别的拒绝",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "时间：支持 2024 / 2024-02 / 2024-02-10 14:30，拒绝 2024-02-30",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "修改时间早于创建时间报错",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "保存位置拆分：+ ＋ ； 、 都算分隔",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "关键 / 高级只有 1 处保存位置时提醒",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "HEIC 照片提醒不在 LoC 首选格式里",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "体检：6 条示例，高级以上 4 条，接管说明 75%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CSV 往返：导出再导入，6 条一字不差",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CSV 导入：含密码的行被拒绝并给出行号",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CSV 导出防公式注入（=、+、-、@ 开头加单引号）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "格式嗅探：PNG 改名成 .jpg 仍识别为 PNG",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "格式嗅探：PDF 带版本号",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "SHA-256 与已知值一致（abc）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "BagIt 清单：只收有文件名和校验值的记录",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "接管清单按重要程度排序，且不含「密码」二字以外的敏感内容",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "带空格或横线的卡号也拦住，日期区间不误拦",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "「密码 hunter22」这种只用空格分隔的写法也拦住，「密码放在 1Password」不误拦",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

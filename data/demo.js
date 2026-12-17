@@ -1,0 +1,9 @@
+/* 示例记录：前 3 条照抄对话第五节的虚构示例（来源：用户 Grok 对话，未独立核验），后 3 条是本站构造的，用来演示体检会查出什么。 */
+window.DA_DEMO = [
+ { name: "2023年家庭旅行视频", category: "媒体/视频", source: "iPhone", created: "2023-07-15", modified: "", version: "原片", rights: "个人所有", locations: "iCloud Photos + 外置硬盘", importance: "高", handover: "通过 Apple 数据导出或照片 App 导出原视频；家庭共享相册已开启", format: "", checksum: "", note: "对话示例 1（虚构）", file: "" },
+ { name: "房屋租赁合同", category: "创作与文档/合同", source: "扫描", created: "2022-03-01", modified: "", version: "签署版", rights: "个人持有", locations: "加密本地文件夹 + Google Drive", importance: "关键", handover: "扫描件为 PDF；接管人可从指定家庭文件夹获取副本，无需额外凭据", format: "PDF", checksum: "", note: "对话示例 2（虚构）", file: "" },
+ { name: "软件设计授权记录", category: "授权与许可/软件授权", source: "购买邮件", created: "2024-01-10", modified: "", version: "当前", rights: "个人永久授权", locations: "知识笔记库", importance: "中", handover: "仅记录授权类型与购买日期；激活信息由用户另行安全保管", format: "", checksum: "", note: "对话示例 3（虚构）", file: "" },
+ { name: "2024 年手机照片（未整理）", category: "媒体/照片", source: "手机相机", created: "2024", modified: "2024-12-31", version: "原片", rights: "个人所有", locations: "iCloud 照片", importance: "高", handover: "", format: "HEIC", checksum: "", note: "本站构造示例", file: "" },
+ { name: "毕业设计源文件", category: "创作与文档/设计作品", source: "Figma + 本地", created: "2019-06", modified: "2019-06-20", version: "终稿 v3", rights: "个人所有，可用于作品集", locations: "Figma 云端 + 外置硬盘「Work_2019」", importance: "中", handover: "Figma 文件可导出 .fig；外置硬盘里有 PDF 版", format: "FIG / PDF", checksum: "", note: "本站构造示例", file: "" },
+ { name: "读书笔记库", category: "知识/笔记", source: "本地 Markdown", created: "2021-03", modified: "2026-12-01", version: "持续更新", rights: "个人所有", locations: "本地文件夹 + 网盘同步 + 每季度导出包到外置硬盘", importance: "高", handover: "全部是 Markdown 纯文本，任何编辑器都能打开；网盘里的同名文件夹就是最新版", format: "Markdown", checksum: "", note: "本站构造示例", file: "" }
+];
