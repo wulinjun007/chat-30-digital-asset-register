@@ -1,0 +1,178 @@
+{
+ "base": "https://wulinjun007.github.io/chat-30-digital-asset-register/",
+ "at": "2026-12-17T09:29:29.927Z",
+ "passed": 34,
+ "total": 34,
+ "checks": [
+  {
+   "name": "打开时登记表为空，显示空状态",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "类别下拉有 6 个一级类目",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "载入示例：6 条",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "name": "载入后示例按钮变为不可用，不会重复载入",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "备注里写了密码：拦住不保存",
+   "ok": true,
+   "detail": "备注里有密码（ab****45），这张表不收这类信息，请删掉没写保存位置没写格式"
+  },
+  {
+   "name": "备注里是能过 Luhn 校验的卡号：拦住",
+   "ok": true,
+   "detail": "备注里有银行卡号（41****11），这张表不收这类信息，请删掉没写保存位置没写格式"
+  },
+  {
+   "name": "从本机文件算出的 SHA-256 与 node crypto 一致，格式认作 PNG",
+   "ok": true,
+   "detail": "PNG sha256:3c8ea123fa646"
+  },
+  {
+   "name": "关键资产没写接管说明：能保存，但给出提醒",
+   "ok": true,
+   "detail": "已保存「家庭合影 2024」。提醒：关键 / 高级资产缺接管说明"
+  },
+  {
+   "name": "搜索能筛选",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "按重要程度筛「关键」",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "体检：5 个指标，总数 7",
+   "ok": true,
+   "detail": "7/5/60%/80%/1"
+  },
+  {
+   "name": "体检按资产分组列问题，每个资产一行、一个「去改」",
+   "ok": true,
+   "detail": "5 个资产"
+  },
+  {
+   "name": "体检点出「家庭合影 2024」缺接管说明",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "「去改」回到登记页并填入这一条",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "更新后条数不变",
+   "ok": true,
+   "detail": "已更新「家庭合影 2024」。"
+  },
+  {
+   "name": "导出 CSV：带 BOM、7 行数据、13+1 列表头",
+   "ok": true,
+   "detail": "asset-register-2026-12-17.csv"
+  },
+  {
+   "name": "导出 JSON：7 条",
+   "ok": true,
+   "detail": "asset-register-2026-12-17.json"
+  },
+  {
+   "name": "导出 BagIt manifest：含 photo.png 的 SHA-256",
+   "ok": true,
+   "detail": "3c8ea123fa64653ba39218e511d84e14735b00e970de12a5d62811e471b44347  data/photo.png"
+  },
+  {
+   "name": "导出接管清单 Markdown：关键资产在内、没有密码字样的内容",
+   "ok": true,
+   "detail": "handover-2026-12-17.md"
+  },
+  {
+   "name": "导入 CSV：合格的 1 条进来，带密码的那行被拒并说明行号",
+   "ok": true,
+   "detail": "导入 1 条。第 3 行「导入测试 B」没导入：备注里有密码（hu****22），这张表不收这类信息，请删掉"
+  },
+  {
+   "name": "坏 JSON 给出错误，不改数据",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "删除先确认，确认后少一条",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "取消确认则不删",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "刷新后登记还在（只存本机）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "方向键能切换标签页",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "验证只在最后一节 #verify",
+   "ok": true,
+   "detail": "s01,s02,s03,s04,tool,s06,s07,s08,s09,verify"
+  },
+  {
+   "name": "页面标注「AI 生成」和「来源：用户 Grok 对话，未独立核验」",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "全部图片加载成功",
+   "ok": true,
+   "detail": "22 张"
+  },
+  {
+   "name": "axe（WCAG 2.1 AA）0 项违规",
+   "ok": true,
+   "detail": "通过 31 条规则"
+  },
+  {
+   "name": "没有 JS 报错",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "不请求外部资源",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "没有 4xx/5xx",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "手机宽 390px 无横向溢出",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "name": "手机上登记列表的「删除」按钮在屏幕内，不用横向滑",
+   "ok": true,
+   "detail": "150px"
+  }
+ ]
+}
