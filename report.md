@@ -3,7 +3,7 @@
 - 仓库：https://github.com/wulinjun007/chat-30-digital-asset-register
 - 线上：https://wulinjun007.github.io/chat-30-digital-asset-register/
 - 视觉风格：图书馆书脊 · 索书号排架（暖灰墙底、布面书脊色（瓶绿 / 牛血红 / 藏青）做节头、烫金细字、白色索书号标签配黑色等宽号码、书架底板阴影线，没有渐变色块）
-- 生成时间：2026-12-17 17:24（上海时间）
+- 生成时间：2026-12-17 17:29（上海时间）
 
 ## 01 需求
 
@@ -234,6 +234,8 @@ BagIt 把校验和写成一个纯文本清单：每行「摘要 + 两个空格 +
 | t3 ocfl-py 2.1.0 | v1、v2 两个版本，校验 VALID；v2 的 6 个文件摘要 6 个一致 | trials/t3_py.json |
 | t3 fido 1.6.1 vs 本站格式嗅探 | 7/7 一致 | trials/t3_py.json |
 | t5 页面与工具（本地，Chromium） | 34/34 通过 | trials/t5_result.json |
+| t5 页面与工具（线上地址） | 34/34 通过 | trials/t5_live_result.json |
+| curl -sI 线上全部文件 | 55/55 返回 200 | trials/head_check.txt |
 
 ### 需要你确认或操作
 

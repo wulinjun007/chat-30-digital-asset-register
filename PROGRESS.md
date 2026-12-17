@@ -8,3 +8,6 @@
 - [x] 17:21 t5 首跑：发现并修了 2 个真问题（类别字段 id 不一致导致保存报错；带空格的卡号没拦住），测试脚本 2 处修正（隐藏 option 等待、接管清单按钮在体检页）；t1 增至 30/30
 - [x] 17:24 5 轮去 AI 味完成（R1–R5 见 iterations/ROUND_LOG.md），t5 本地重跑
 - [x] 17:27 建仓 chat-30-digital-asset-register（id 1500439186）
+- [x] 17:27 推送 main 174709e（54 个文件，一次 pushFiles）
+- [x] 17:27 建 gh-pages 分支（来自 main）
+- [x] 17:29 线上 curl HEAD 55/55=200、线上 t5 通过，重新生成 #verify 并回推 main + gh-pages
